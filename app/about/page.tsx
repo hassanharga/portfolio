@@ -8,8 +8,7 @@ import { siteConfig } from '@/data/site';
 
 export const metadata: Metadata = {
   title: `About ${siteConfig.name} | ${siteConfig.positioning}`,
-  description:
-    'Profile of Hassan Mohamed, an Egypt-based senior full-stack engineer working with Node.js, TypeScript, React, Next.js, and Go.',
+  description: siteConfig.description,
   alternates: {
     canonical: '/about',
   },

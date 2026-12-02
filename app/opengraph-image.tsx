@@ -1,3 +1,5 @@
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { ImageResponse } from 'next/og';
 import { siteConfig } from '@/data/site';
 
@@ -5,7 +7,9 @@ export const alt = `${siteConfig.name}, ${siteConfig.title}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-export default function OpengraphImage() {
+export default async function OpengraphImage() {
+  const portrait = await readFile(join(process.cwd(), 'public', 'images', 'avatar.png'));
+
   return new ImageResponse(
     (
       <div
@@ -53,21 +57,26 @@ export default function OpengraphImage() {
         </div>
         <div
           style={{
-            display: 'flex',
-            gap: '16px',
             marginTop: '40px',
             fontSize: '28px',
             color: '#d9a441',
           }}
         >
-          <span>Node.js</span>
-          <span style={{ color: '#5a5048' }}>·</span>
-          <span>React</span>
-          <span style={{ color: '#5a5048' }}>·</span>
-          <span>Next.js</span>
-          <span style={{ color: '#5a5048' }}>·</span>
-          <span>Go</span>
+          Node.js &amp; NestJS | React &amp; Next.js | TypeScript
         </div>
+        <img
+          src={`data:image/png;base64,${portrait.toString('base64')}`}
+          alt={siteConfig.name}
+          width={310}
+          height={388}
+          style={{
+            position: 'absolute',
+            top: 121,
+            right: 80,
+            objectFit: 'cover',
+            borderRadius: 24,
+          }}
+        />
       </div>
     ),
     size,

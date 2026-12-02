@@ -5,7 +5,7 @@ export const cvUrl = 'https://flowcv.com/resume/q851s66nns';
 export const heroContent = {
   name: 'Hassan Mohamed',
   title: 'Senior Full-Stack Engineer | Node.js, React, Next.js & TypeScript',
-  bio: 'Senior full-stack engineer with 7+ years building web applications and backend services across mobility, telecom, healthcare, and tourism. I work with Node.js, NestJS, React, Next.js, and TypeScript, share ownership of critical mobility services, and guide cross-team integrations and RFC-based technical decisions.',
+  bio: 'I’m Hassan Mohamed, a senior full-stack engineer with 7+ years of experience across mobility, telecom, healthcare, and tourism. I build backend services with Node.js and NestJS and web applications with React, Next.js, and TypeScript. I share ownership of production services, guide cross-team integrations, and help shape technical decisions through RFCs.',
   proofPoints: ['Frontend applications', 'Backend services', 'Cross-team delivery'],
 };
 
@@ -162,9 +162,9 @@ export const projects = [
     slug: 'yassir',
     category: 'Professional',
     title: 'Yassir',
-    description: 'Ride-hailing product work across backend services, delivery tooling, and platform operations.',
+    description: 'Hassan Mohamed’s work on Yassir’s ride-hailing platform spans dispatch, location, and mapping services in Node.js and NestJS, plus an internal Next.js operations dashboard.',
     contribution:
-      'Share Core-team ownership of critical Node.js and NestJS services across dispatch, location, and mapping, guide cross-team integrations, and help shape technical decisions through RFCs. Replaced version-checked updates in dispatch pool joins with atomic MongoDB appends and built an internal Next.js operations dashboard.',
+      'Share ownership of dispatch, location, and mapping services on Yassir’s Core team, guide cross-team integrations, and help shape technical decisions through RFCs. Replaced version-checked updates in dispatch pool joins with atomic MongoDB appends and built an internal Next.js dashboard to investigate dispatch behavior and manage dispatch strategies.',
     outcome: 'Core mobility services and operations tooling. Contributed to query and index optimization that reduced one query from 600 ms to 3 ms in MongoDB Atlas, and cluster right-sizing from M400 to M200 that halved cluster cost.',
     tags: [
       'TypeScript ',

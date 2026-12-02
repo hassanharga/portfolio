@@ -6,7 +6,7 @@ export const siteConfig = {
   title: 'Senior Full-Stack Engineer',
   positioning: 'Senior full-stack engineer',
   description:
-    'Hassan Mohamed is a senior full-stack engineer building product systems with Node.js, TypeScript, React, Next.js, and Go.',
+    'Hassan Mohamed is an Egypt-based senior full-stack engineer building with Node.js, NestJS, React, Next.js, and TypeScript.',
   locale: 'en_US',
   language: 'en',
   personId: `${siteUrl}/#person`,

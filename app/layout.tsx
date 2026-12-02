@@ -84,6 +84,7 @@ const jsonLd = {
       sameAs: [contact.linkedin, contact.github],
       knowsAbout: [
         'Node.js',
+        'NestJS',
         'React',
         'Next.js',
         'Angular',
